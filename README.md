@@ -62,3 +62,4 @@ Save your first working ruleset as a preset before you touch a live folder. Once
 Bulk Rename Portable is a third party utility for Windows. File renaming behavior, token syntax, and preview stages may differ between releases, so keep a mapping export. All product names referenced belong to their respective owners.
 
 <!-- m:72b47f1d99 -->
+
